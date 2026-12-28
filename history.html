@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History · StrideSense</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#04030c">
+</head>
+<body>
+
+<main>
+  <section id="history">
+    <div class="hist-head">
+      <div>
+        <span class="tag">Saved walks</span>
+        <h3>Walk history</h3>
+        <p>Your past analyses, kept only in this browser.</p>
+      </div>
+      <div class="hist-tools">
+        <select id="resultFilter" aria-label="Filter by result">
+          <option value="all">All results</option><option value="male">Male</option><option value="female">Female</option><option value="uncertain">Not sure</option><option value="none">Silhouettes only</option>
+        </select>
+        <button type="button" id="clearHistory">Clear all</button>
+      </div>
+    </div>
+    <div id="historyList"></div>
+  </section>
+</main>
+
+<script src="layout.js"></script>
+<script src="history.js"></script>
+<script src="status.js"></script>
+</body>
+</html>
